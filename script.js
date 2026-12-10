@@ -5,28 +5,27 @@ const ctx = canvas.getContext("2d");
 const projectsData = {
 "luxfera": {
   title: "Luxfera",
-  role: "Focus: Gameplay Programming, Game Design",
+  role: "Focus: Gameplay Programming, Level Design",
   desc: "A 2D arcade shoot’em up prototype built in Unity where players survive waves of enemies across three linear levels with increasing difficulty. The gameplay combines projectile dodging, enemy wave management, and a unique close-range mechanic called the Filament Whip, allowing multi-target attacks, enemy executions, chain eliminations, and projectile parries. The prototype focuses on fast-paced combat, player responsiveness, and gameplay experimentation.",
   images: ["images/whip.png", "images/menu.png", "images/tuto.png", "images/levels.png"]
 },
 
 "sweet-reverie": {
   title: "Sweet Reverie",
-  role: "Focus: Gameplay Programming, Game Design, Level Design",
-  desc: "Sweet Reverie is a roguelike action prototype currently in development. Players explore dangerous dungeons, fight ingredient-themed enemies, avoid traps, and collect rare resources. After each run, players return to a bakery hub where collected ingredients are automatically stored and used for recipe progression systems. The project focuses on combat mechanics, dungeon exploration, progression loops, and integrating a unique bakery-themed gameplay experience.",
-  images: ["images/Menu_UI_concept_rough_af.webp", "images/Conciipt.png","images/sweetreverie.png"]
+ role: "Game Programming, Level Design, Environment Design",
+  desc: "Sweet Reverie is a 3D isometric action roguelite developed with Unity 6 as our final project for the Video Game Creator program. The game follows a baker who has lost their sense of taste and must explore dangerous dungeons to collect ingredients and restore it.\n\nThe gameplay combines fast-paced combat, dungeon exploration, room-based progression, traps, and resource collection. Players return to a bakery hub between runs, where collected ingredients contribute to recipe creation and progression. The experience culminates in tasting challenges that test the recipes created by the player.\n\nMy contributions focused on gameplay programming, game mechanics, level and room design, environment setup, and implementing gameplay systems to create a cohesive player experience.",
+  images: ["images/SW (1).png", "images/SW (2).png","images/SW (3).png","images/SW (4).png","images/SW (5).png","images/SW (6).png"]
 },
 "behind-wall": {
   title: "Behind the Wall",
-  role: "Role: Gameplay Programming, Game Design",
-  desc: "A first-person adventure and escape game prototype inspired by the historic Kara Prison in Meknès, Morocco. The project combines exploration, environmental puzzles, and cultural storytelling within a mysterious and immersive atmosphere. Players explore different areas of the prison, solve puzzles, collect key objects, and uncover hidden passages while avoiding traps and dangers.\n\nContributions included gameplay programming, puzzle design, interaction systems, player progression, and the integration of cultural and environmental elements to create an immersive experience inspired by Moroccan heritage.",
-  images: ["images/BH1.png", "images/BH2.png", "images/BH3.png", "images/BH4.png"]
+  role: "Role: Gameplay Programming",
+   desc: "Behind the Wall is a first-person adventure and escape game prototype developed with Unity. The project focuses on exploration, environmental puzzles, and interactive gameplay within a mysterious setting.\n\nPlayers explore different areas, search for clues, collect key objects, solve puzzles, and discover new paths while progressing through the environment.\n\nMy contributions included gameplay programming, puzzle design, interaction systems, and player progression.",
 },
 
 "dans-ombre": {
   title: "Dans l'Ombre",
-  role: "Focus: Gameplay Programming, Puzzle Design, Exploration Design, Interaction Systems",
-  desc: "Prototype d’escape game en vue à la première personne développé sous Unity. Le projet se concentre sur l’exploration, les interactions environnementales et la résolution de puzzles simples dans une maison mystérieuse. Le joueur doit découvrir des indices, débloquer de nouvelles zones et trouver un moyen de s’échapper avant le retour du gardien.\n\nContributions sur la conception des mécaniques gameplay, les systèmes d’interaction, la progression du joueur, ainsi que l’intégration d’éléments visuels et sonores afin de renforcer l’immersion et l’ambiance du prototype.",
+  role: "Focus: Gameplay Programming",
+  desc: "Dans l'Ombre is a first-person escape game prototype developed with Unity. Set in a mysterious house, the experience revolves around exploration, environmental interactions, and puzzle-solving.\n\nPlayers must investigate their surroundings, discover clues, unlock new areas, and find a way to escape before the guardian returns.\n\nMy contributions focused on gameplay mechanics, interaction systems, puzzle implementation, player progression, and integrating visual and audio elements to support the atmosphere.",
   images: [
     "images/DO.png",
     "images/DO2.png",
