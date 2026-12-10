@@ -669,23 +669,7 @@ body {
   text-shadow: 0 0 20px #a06bff, 0 0 40px #ff6ec7;
   animation: glowPulse 3s infinite alternate;
 }
-.itch-link-btn {
-    display: inline-block;
-    margin-top: 10px;
-    padding: 10px 20px;
-    background: #7C5CFC;
-    color: #ffffff;
-    text-decoration: none;
-    border-radius: 8px;
-    font-weight: bold;
-    transition: all 0.3s ease;
-}
-
-.itch-link-btn:hover {
-    background: #6242DF;
-    transform: translateY(-3px);
-    box-shadow: 0 5px 15px rgba(124, 92, 252, 0.3);
-}
+itch-link-btn
 /* Timeline */
 .timeline {
   position: relative;
